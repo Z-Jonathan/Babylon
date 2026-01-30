@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<!-- To enable dark mode, add class="dark" to the <html> tag above -->
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Babylon</title>
+    <link href="output.css" rel="stylesheet">
+    <style>
+        /* Ensure popup width constraint */
+        body {
+            width: 400px;
+            min-height: 500px;
+        }
+    </style>
+</head>
+
+<body class="bg-zinc-50 dark:bg-zinc-900 text-zinc-900 dark:text-zinc-100 transition-colors">
+    <!-- Header -->
+    <header class="flex items-center justify-between px-5 py-4 border-b border-zinc-200 dark:border-zinc-700">
+        <div class="flex items-center gap-2.5">
+            <svg class="w-5 h-5 text-indigo-600 dark:text-indigo-500" fill="none" stroke="currentColor"
+                viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                    d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z" />
+            </svg>
+            <h1 class="text-lg font-semibold text-zinc-900 dark:text-zinc-100">Babylon</h1>
+        </div>
+        <button class="p-1.5 rounded-lg hover:bg-zinc-100 dark:hover:bg-zinc-800 transition-colors">
+            <svg class="w-4 h-4 text-zinc-600 dark:text-zinc-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                    d="M10.325 4.317c.426-1.756 2.924-1.756 3.35 0a1.724 1.724 0 002.573 1.066c1.543-.94 3.31.826 2.37 2.37a1.724 1.724 0 001.065 2.572c1.756.426 1.756 2.924 0 3.35a1.724 1.724 0 00-1.066 2.573c.94 1.543-.826 3.31-2.37 2.37a1.724 1.724 0 00-2.572 1.065c-.426 1.756-2.924 1.756-3.35 0a1.724 1.724 0 00-2.573-1.066c-1.543.94-3.31-.826-2.37-2.37a1.724 1.724 0 00-1.065-2.572c-1.756-.426-1.756-2.924 0-3.35a1.724 1.724 0 001.066-2.573c-.94-1.543.826-3.31 2.37-2.37.996.608 2.296.07 2.572-1.065z" />
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                    d="M15 12a3 3 0 11-6 0 3 3 0 016 0z" />
+            </svg>
+        </button>
+    </header>
+
+    <main class="px-5 py-4 space-y-5">
+        <!-- Status Card -->
+        <div
+            class="bg-indigo-50 dark:bg-indigo-950/30 border border-indigo-200 dark:border-indigo-800/50 rounded-xl p-3.5">
+            <div class="flex items-center gap-2.5">
+                <div class="flex-shrink-0 w-2 h-2 rounded-full bg-green-500 dark:bg-green-400"></div>
+                <p class="text-sm font-medium text-indigo-900 dark:text-indigo-200">Portal detected</p>
+            </div>
+        </div>
+
+        <!-- Step 1: Scan Schedule -->
+        <section class="space-y-2.5">
+            <h2 class="text-xs font-semibold text-zinc-700 dark:text-zinc-400 uppercase tracking-wide">Step 1</h2>
+            <button
+                class="w-full bg-indigo-600 dark:bg-indigo-500 hover:bg-indigo-700 dark:hover:bg-indigo-600 text-white font-medium py-2.5 px-4 rounded-xl transition-colors shadow-sm">
+                Scan Schedule
+            </button>
+            <button
+                class="w-full bg-zinc-200 dark:bg-zinc-800 text-zinc-500 dark:text-zinc-500 font-medium py-2.5 px-4 rounded-xl cursor-not-allowed"
+                disabled>
+                Scan Schedule
+            </button>
+        </section>
+
+        <!-- Step 2: Schedule Preview -->
+        <section class="space-y-2.5">
+            <h2 class="text-xs font-semibold text-zinc-700 dark:text-zinc-400 uppercase tracking-wide">Step 2</h2>
+            <div
+                class="bg-white dark:bg-zinc-800 border border-zinc-200 dark:border-zinc-700 rounded-xl shadow-sm overflow-hidden">
+                <div class="max-h-64 overflow-y-auto">
+                    <!-- Class Card 1 -->
+                    <div class="px-4 py-3 border-b border-zinc-200 dark:border-zinc-700 last:border-b-0">
+                        <div class="flex items-start justify-between gap-3">
+                            <div class="flex-1 min-w-0">
+                                <h3 class="text-sm font-semibold text-zinc-900 dark:text-zinc-100 truncate">Introduction
+                                    to Computer Science</h3>
+                                <div class="mt-1.5 space-y-1">
+                                    <p class="text-xs text-zinc-600 dark:text-zinc-400">Mon, Wed, Fri</p>
+                                    <p class="text-xs text-zinc-600 dark:text-zinc-400">10:00 AM - 11:15 AM</p>
+                                    <p class="text-xs text-zinc-600 dark:text-zinc-400">Silver Center, Room 201</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Class Card 2 -->
+                    <div class="px-4 py-3 border-b border-zinc-200 dark:border-zinc-700 last:border-b-0">
+                        <div class="flex items-start justify-between gap-3">
+                            <div class="flex-1 min-w-0">
+                                <h3 class="text-sm font-semibold text-zinc-900 dark:text-zinc-100 truncate">Linear
+                                    Algebra</h3>
+                                <div class="mt-1.5 space-y-1">
+                                    <p class="text-xs text-zinc-600 dark:text-zinc-400">Tue, Thu</p>
+                                    <p class="text-xs text-zinc-600 dark:text-zinc-400">2:00 PM - 3:15 PM</p>
+                                    <p class="text-xs text-zinc-600 dark:text-zinc-400">Kimmel Center, Room 405</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Class Card 3 -->
+                    <div class="px-4 py-3 border-b border-zinc-200 dark:border-zinc-700 last:border-b-0">
+                        <div class="flex items-start justify-between gap-3">
+                            <div class="flex-1 min-w-0">
+                                <h3 class="text-sm font-semibold text-zinc-900 dark:text-zinc-100 truncate">Modern Art
+                                    History</h3>
+                                <div class="mt-1.5 space-y-1">
+                                    <p class="text-xs text-zinc-600 dark:text-zinc-400">Mon, Wed</p>
+                                    <p class="text-xs text-zinc-600 dark:text-zinc-400">1:00 PM - 2:15 PM</p>
+                                    <p class="text-xs text-zinc-600 dark:text-zinc-400">Bobst Library, Room 120</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Class Card 4 -->
+                    <div class="px-4 py-3 border-b border-zinc-200 dark:border-zinc-700 last:border-b-0">
+                        <div class="flex items-start justify-between gap-3">
+                            <div class="flex-1 min-w-0">
+                                <h3 class="text-sm font-semibold text-zinc-900 dark:text-zinc-100 truncate">Organic
+                                    Chemistry Lab</h3>
+                                <div class="mt-1.5 space-y-1">
+                                    <p class="text-xs text-zinc-600 dark:text-zinc-400">Thu</p>
+                                    <p class="text-xs text-zinc-600 dark:text-zinc-400">9:00 AM - 12:00 PM</p>
+                                    <p class="text-xs text-zinc-600 dark:text-zinc-400">Meyer Hall, Lab 301</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Class Card 5 -->
+                    <div class="px-4 py-3">
+                        <div class="flex items-start justify-between gap-3">
+                            <div class="flex-1 min-w-0">
+                                <h3 class="text-sm font-semibold text-zinc-900 dark:text-zinc-100 truncate">Introduction
+                                    to Philosophy</h3>
+                                <div class="mt-1.5 space-y-1">
+                                    <p class="text-xs text-zinc-600 dark:text-zinc-400">Tue, Thu</p>
+                                    <p class="text-xs text-zinc-600 dark:text-zinc-400">11:00 AM - 12:15 PM</p>
+                                    <p class="text-xs text-zinc-600 dark:text-zinc-400">Silver Center, Room 305</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Step 3: Calendar Import -->
+        <section class="space-y-2.5">
+            <h2 class="text-xs font-semibold text-zinc-700 dark:text-zinc-400 uppercase tracking-wide">Step 3</h2>
+            <div
+                class="bg-white dark:bg-zinc-800 border border-zinc-200 dark:border-zinc-700 rounded-xl p-4 shadow-sm space-y-3">
+                <div class="flex items-center justify-between">
+                    <div class="flex items-center gap-2.5">
+                        <svg class="w-5 h-5 text-zinc-600 dark:text-zinc-400" fill="none" stroke="currentColor"
+                            viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                d="M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-6 0a1 1 0 001-1v-4a1 1 0 011-1h2a1 1 0 011 1v4a1 1 0 001 1m-6 0h6" />
+                        </svg>
+                        <span class="text-sm font-medium text-zinc-900 dark:text-zinc-100">Google Calendar</span>
+                    </div>
+                    <span
+                        class="inline-flex items-center gap-1.5 px-2 py-1 rounded-md bg-green-100 dark:bg-green-900/30 text-green-700 dark:text-green-400 text-xs font-medium">
+                        <div class="w-1.5 h-1.5 rounded-full bg-green-500 dark:bg-green-400"></div>
+                        Connected
+                    </span>
+                </div>
+                <div class="pt-2 border-t border-zinc-200 dark:border-zinc-700">
+                    <select
+                        class="w-full bg-white dark:bg-zinc-800 border border-zinc-200 dark:border-zinc-700 text-zinc-900 dark:text-zinc-100 text-sm rounded-lg px-3 py-2 focus:outline-none focus:ring-2 focus:ring-indigo-500 dark:focus:ring-indigo-400 focus:border-transparent">
+                        <option>My Calendar</option>
+                        <option>Work</option>
+                        <option>Personal</option>
+                    </select>
+                </div>
+                <button
+                    class="w-full bg-indigo-600 dark:bg-indigo-500 hover:bg-indigo-700 dark:hover:bg-indigo-600 text-white font-medium py-2.5 px-4 rounded-xl transition-colors shadow-sm">
+                    Import to Calendar
+                </button>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="px-5 py-3 border-t border-zinc-200 dark:border-zinc-700">
+        <p class="text-xs text-zinc-500 dark:text-zinc-500 text-center">
+            Your data stays private.
+            <a href="#" class="text-indigo-600 dark:text-indigo-400 hover:underline">Learn more</a>
+        </p>
+    </footer>
+</body>
+
+</html>
